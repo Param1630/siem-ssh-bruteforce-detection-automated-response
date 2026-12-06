@@ -105,6 +105,3 @@ See the [`screenshots/`](screenshots/) directory for:
 
 Splunk Enterprise | Ubuntu | Kali Linux | Docker | Bash | iptables | SPL
 
-## Disclaimer
-
-This project was developed for educational purposes in a controlled lab environment. Attack simulations were performed for authorized testing only.
