@@ -1,0 +1,26 @@
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials/
+secrets/
+
+# Logs and generated data
+*.log
+data/
+volumes/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
